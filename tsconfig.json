@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "CommonJS",
+    "lib": ["ES2020"],
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "allowSyntheticDefaultImports": true,
+    "outDir": "./dist",
+    "sourceMap": true
+  },
+  // ✨ UPDATED to be more robust, as you suggested! ✨
+  "include": ["main.ts", "preload.ts", "declaration.d.ts"],
+  "exclude": ["node_modules", "frontend", "backend"]
+}

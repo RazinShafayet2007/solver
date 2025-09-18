@@ -1,0 +1,30 @@
+{
+    "compilerOptions": {
+      /* File Layout */
+      "rootDir": "./src",
+      "outDir": "./dist",
+  
+      /* Environment Settings */
+      "target": "ES2020",               
+      "module": "commonjs",             
+      "lib": ["esnext"],                
+      "types": ["node"],                
+  
+      /* Outputs */
+      "sourceMap": true,
+      "declaration": true,
+      "declarationMap": true,
+  
+      /* Type Checking */
+      "strict": true,
+      "noUncheckedIndexedAccess": true,
+      "exactOptionalPropertyTypes": true,
+  
+      /* Node.js interop */
+      "esModuleInterop": true,
+      "skipLibCheck": true
+    },
+    "include": ["src"],
+    "exclude": ["node_modules", "dist"]
+  }
+  
